@@ -1,4 +1,4 @@
-
+import Image from "next/image";
 import { songs } from "@/data/songs";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -30,9 +30,16 @@ export default async function SongPage({
       {/* Navbar */}
       <nav className="border-b border-slate-200 bg-white">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 sm:px-8">
-          <Link href="/" className="text-2xl font-extrabold text-blue-950">
-            Music<span className="text-amber-500">For</span>God
-          </Link>
+          <Link href="/" className="flex items-center">
+  <Image
+    src="/logo.png"
+    alt="MusicForGod"
+    width={180}
+    height={60}
+    priority
+    className="h-12 w-auto object-contain"
+  />
+</Link>
 
           <Link
             href="/#songs"

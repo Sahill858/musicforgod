@@ -1,6 +1,6 @@
 
 "use client";
-
+import Image from "next/image";
 import Link from "next/link";
 import { songs } from "@/data/songs";
 import { useState } from "react";
@@ -25,9 +25,16 @@ export default function Home() {
       {/* Navbar */}
       <nav className="sticky top-0 z-50 border-b border-slate-200/70 bg-white/95 backdrop-blur">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 sm:px-8">
-          <Link href="/" className="text-2xl font-extrabold tracking-tight text-blue-950">
-            Music<span className="text-amber-500">For</span>God
-          </Link>
+          <Link href="/" className="flex items-center">
+  <Image
+    src="/logo.png"
+    alt="MusicForGod"
+    width={180}
+    height={60}
+    priority
+    className="h-12 w-auto object-contain"
+  />
+</Link>
 
           <div className="flex items-center gap-5 text-sm font-semibold sm:gap-8">
             <Link href="/" className="text-blue-950">Home</Link>
