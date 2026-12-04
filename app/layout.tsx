@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "MusicForGod",
+  title: "Music For God",
   description:
     "Find Christian worship song chords and keyboard notes. Download free song PDFs at MusicForGod.",
   icons: {
