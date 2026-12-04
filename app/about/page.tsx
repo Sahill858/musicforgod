@@ -128,24 +128,26 @@ export default function AboutPage() {
             </ul>
           </div>
            
-<section className="mt-12 text-center">
-  <h2 className="mb-4 text-2xl font-bold text-white">
+
+{/* Follow Music For God */}
+<div className="rounded-2xl bg-[#071936] px-6 py-10 text-center">
+  <h2 className="text-2xl font-bold text-white">
     Follow Music For God
   </h2>
 
-  <p className="mb-5 text-gray-300">
+  <p className="mx-auto mt-3 max-w-xl leading-7 text-blue-200">
     Stay connected with us for worship music, keyboard tutorials,
     and new songs.
   </p>
 
-  <div className="flex justify-center gap-4">
+  <div className="mt-6 flex flex-wrap justify-center gap-4">
     <a
       href="https://youtube.com/@musicforgod8008"
       target="_blank"
       rel="noopener noreferrer"
       className="rounded-lg bg-red-600 px-5 py-3 font-semibold text-white transition hover:bg-red-700"
     >
-      Subscribe on YouTube
+      Subscribe on YouTube ↗
     </a>
 
     <a
@@ -154,10 +156,11 @@ export default function AboutPage() {
       rel="noopener noreferrer"
       className="rounded-lg bg-pink-600 px-5 py-3 font-semibold text-white transition hover:bg-pink-700"
     >
-      Follow on Instagram
+      Follow on Instagram ↗
     </a>
   </div>
-</section>
+</div>
+
 
           <div className="rounded-2xl bg-blue-50 p-7">
             <h2 className="text-2xl font-extrabold text-blue-950">
@@ -195,6 +198,9 @@ export default function AboutPage() {
           <Link href="/privacy-policy" className="hover:text-amber-400">
             Privacy Policy
           </Link>
+          <Link href="/terms-and-conditions" className="hover:text-amber-400">
+  Terms & Conditions
+</Link>
         </div>
       </footer>
     </main>
