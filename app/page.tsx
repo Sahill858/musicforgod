@@ -39,7 +39,8 @@ export default function Home() {
           <div className="flex items-center gap-5 text-sm font-semibold sm:gap-8">
             <Link href="/" className="text-blue-950">Home</Link>
             <Link href="#songs" className="text-slate-600 transition hover:text-blue-900">Songs</Link>
-            <Link href="#about" className="text-slate-600 transition hover:text-blue-900">About</Link>
+            <Link href="/about" className="text-slate-600 transition hover:text-blue-900">About</Link>
+            <Link href="/contact" className="rounded-full border border-amber-400 px-5 py-2 text-sm font-semibold text-amber-400 transition hover:bg-amber-400 hover:text-blue-950">Contact Us</Link>
           </div>
         </div>
       </nav>
@@ -75,6 +76,7 @@ export default function Home() {
           <div className="mx-auto mt-12 max-w-2xl">
             <input
               type="text"
+              aria-label="Search worship songs"
               value={search}
               onChange={(e) => setSearch(e.target.value)}
               placeholder="Search your favourite worship song..."
@@ -203,19 +205,37 @@ export default function Home() {
       </section>
 
       {/* Footer */}
-      <footer className="bg-[#071936] px-5 py-10 text-center text-white">
-        <Link href="/" className="text-2xl font-extrabold">
-          Music<span className="text-amber-400">For</span>God
-        </Link>
+      
+<footer className="bg-[#071936] px-5 py-10 text-center text-blue-200">
+  <div className="mx-auto max-w-7xl">
+    <p className="text-lg font-bold text-white">
+      Music For God
+    </p>
 
-        <p className="mx-auto mt-3 max-w-md text-sm leading-6 text-blue-200">
-          Helping worship musicians grow, learn and glorify God through music.
-        </p>
+    <p className="mt-2 text-sm text-blue-200">
+      Helping worship musicians grow through chords and keyboard notes.
+    </p>
 
-        <div className="mt-7 border-t border-white/10 pt-6 text-xs text-blue-300">
-          © 2026 MusicForGod. All rights reserved.
-        </div>
-      </footer>
+    <div className="mt-6 flex flex-wrap justify-center gap-6 text-sm">
+      <Link href="/about" className="transition hover:text-amber-400">
+  About Us
+</Link>
+
+      <Link href="/contact" className="transition hover:text-amber-400">
+        Contact Us
+      </Link>
+
+      <Link href="/privacy-policy" className="transition hover:text-amber-400">
+        Privacy Policy
+      </Link>
+    </div>
+
+    <div className="mt-8 border-t border-white/10 pt-6 text-xs text-blue-300">
+      © 2026 MusicForGod. All rights reserved.
+    </div>
+  </div>
+</footer>
+
     </main>
   );
 }

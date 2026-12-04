@@ -1,3 +1,4 @@
+
 import Image from "next/image";
 import { songs } from "@/data/songs";
 import Link from "next/link";
@@ -26,37 +27,44 @@ export default async function SongPage({
 
   return (
     <main className="min-h-screen bg-[#f8f9fc] text-slate-900">
-
       {/* Navbar */}
-      <nav className="border-b border-slate-200 bg-white">
+      <nav className="sticky top-0 z-50 border-b border-slate-200 bg-white/95 backdrop-blur">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 sm:px-8">
           <Link href="/" className="flex items-center">
-  <Image
-    src="/logo.png"
-    alt="MusicForGod"
-    width={180}
-    height={60}
-    priority
-    className="h-12 w-auto object-contain"
-  />
-</Link>
-
-          <Link
-            href="/#songs"
-            className="text-sm font-semibold text-slate-600 hover:text-blue-900"
-          >
-            Browse Songs
+            <Image
+              src="/logo.png"
+              alt="MusicForGod"
+              width={180}
+              height={60}
+              priority
+              className="h-12 w-auto object-contain"
+            />
           </Link>
+
+          <div className="flex items-center gap-3 sm:gap-6">
+            <Link
+              href="/#songs"
+              className="text-sm font-semibold text-slate-600 transition hover:text-blue-900"
+            >
+              Browse Songs
+            </Link>
+
+            <Link
+              href="/contact"
+              className="rounded-full bg-blue-950 px-4 py-2 text-sm font-semibold text-white transition hover:bg-blue-800 sm:px-5"
+            >
+              Contact Us
+            </Link>
+          </div>
         </div>
       </nav>
 
       {/* Song Header */}
       <section className="bg-gradient-to-br from-[#071936] via-[#102e5c] to-[#173e70] px-5 py-16 text-white sm:py-20">
         <div className="mx-auto max-w-4xl">
-
           <Link
             href="/#songs"
-            className="text-sm font-medium text-blue-200 hover:text-white"
+            className="text-sm font-medium text-blue-200 transition hover:text-white"
           >
             ← Back to All Songs
           </Link>
@@ -78,15 +86,12 @@ export default async function SongPage({
           <p className="mt-5 max-w-2xl leading-7 text-blue-100">
             {song.description}
           </p>
-
         </div>
       </section>
 
       {/* Download Section */}
       <section className="mx-auto max-w-4xl px-5 py-16">
-
         <div className="rounded-3xl border border-slate-200 bg-white p-7 shadow-sm sm:p-10">
-
           <div className="flex h-16 w-16 items-center justify-center rounded-2xl bg-amber-50 text-4xl">
             ♪
           </div>
@@ -123,25 +128,22 @@ export default async function SongPage({
           <p className="mt-4 text-center text-xs text-slate-400">
             Free PDF download • MusicForGod
           </p>
-
         </div>
 
         <div className="mt-8 text-center">
           <Link
             href="/#songs"
-            className="font-semibold text-blue-900 hover:underline"
+            className="font-semibold text-blue-900 transition hover:underline"
           >
             ← Explore More Worship Songs
           </Link>
         </div>
-
       </section>
 
       {/* Footer */}
       <footer className="bg-[#071936] px-5 py-8 text-center text-sm text-blue-200">
         © 2026 MusicForGod. All rights reserved.
       </footer>
-
     </main>
   );
 }
