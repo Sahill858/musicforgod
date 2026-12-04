@@ -206,6 +206,8 @@ export default function Home() {
 
       {/* Footer */}
       
+
+{/* Footer */}
 <footer className="bg-[#071936] px-5 py-10 text-center text-blue-200">
   <div className="mx-auto max-w-7xl">
     <p className="text-lg font-bold text-white">
@@ -216,10 +218,11 @@ export default function Home() {
       Helping worship musicians grow through chords and keyboard notes.
     </p>
 
+    {/* Website Links */}
     <div className="mt-6 flex flex-wrap justify-center gap-6 text-sm">
       <Link href="/about" className="transition hover:text-amber-400">
-  About Us
-</Link>
+        About Us
+      </Link>
 
       <Link href="/contact" className="transition hover:text-amber-400">
         Contact Us
@@ -228,13 +231,46 @@ export default function Home() {
       <Link href="/privacy-policy" className="transition hover:text-amber-400">
         Privacy Policy
       </Link>
+
+      <Link href="/terms-and-conditions" className="transition hover:text-amber-400">
+        Terms & Conditions
+      </Link>
     </div>
 
+    {/* Social Media Links */}
+    <div className="mt-8">
+      <h3 className="mb-4 text-lg font-semibold text-white">
+        Follow Music For God
+      </h3>
+
+      <div className="flex justify-center gap-6 text-sm font-semibold">
+        <a
+          href="https://youtube.com/@musicforgod8008"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="transition hover:text-amber-400"
+        >
+          YouTube ↗
+        </a>
+
+        <a
+          href="https://www.instagram.com/music_for_god_official/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="transition hover:text-amber-400"
+        >
+          Instagram ↗
+        </a>
+      </div>
+    </div>
+
+    {/* Copyright */}
     <div className="mt-8 border-t border-white/10 pt-6 text-xs text-blue-300">
       © 2026 MusicForGod. All rights reserved.
     </div>
   </div>
 </footer>
+
 
     </main>
   );

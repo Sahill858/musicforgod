@@ -127,6 +127,37 @@ export default function AboutPage() {
               <li>✓ Anyone interested in Christian worship music</li>
             </ul>
           </div>
+           
+<section className="mt-12 text-center">
+  <h2 className="mb-4 text-2xl font-bold text-white">
+    Follow Music For God
+  </h2>
+
+  <p className="mb-5 text-gray-300">
+    Stay connected with us for worship music, keyboard tutorials,
+    and new songs.
+  </p>
+
+  <div className="flex justify-center gap-4">
+    <a
+      href="https://youtube.com/@musicforgod8008"
+      target="_blank"
+      rel="noopener noreferrer"
+      className="rounded-lg bg-red-600 px-5 py-3 font-semibold text-white transition hover:bg-red-700"
+    >
+      Subscribe on YouTube
+    </a>
+
+    <a
+      href="https://www.instagram.com/music_for_god_official/"
+      target="_blank"
+      rel="noopener noreferrer"
+      className="rounded-lg bg-pink-600 px-5 py-3 font-semibold text-white transition hover:bg-pink-700"
+    >
+      Follow on Instagram
+    </a>
+  </div>
+</section>
 
           <div className="rounded-2xl bg-blue-50 p-7">
             <h2 className="text-2xl font-extrabold text-blue-950">
