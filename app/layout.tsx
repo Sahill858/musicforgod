@@ -67,12 +67,12 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     >
       <body>
         <Script
-          id="google-adsense"
-          strategy="afterInteractive"
-          async
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8132204324770233"
-          crossOrigin="anonymous"
-        />
+  id="google-adsense"
+  strategy="beforeInteractive"
+  async
+  src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8132204324770233"
+  crossOrigin="anonymous"
+/>
 
         {children}
       </body>
