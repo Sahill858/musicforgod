@@ -26,7 +26,9 @@ export const metadata: Metadata = {
     "Discover Christian worship songs with chords and keyboard notes. Explore Hindi and English worship songs and download convenient PDF resources for free.",
 
   applicationName: "Music For God",
-
+  other: {
+  "google-adsense-account": "ca-pub-8132204324770233",
+  },
   keywords: [
     "Christian worship songs",
     "Hindi Christian song chords",
