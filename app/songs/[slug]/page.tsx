@@ -3,6 +3,7 @@ import Image from "next/image";
 import { songs } from "@/data/songs";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import type { Metadata } from "next";
 
 export const instant = false;
 
@@ -10,6 +11,57 @@ export function generateStaticParams() {
   return songs.map((song) => ({
     slug: song.slug,
   }));
+}
+
+// Dynamic SEO metadata for every song
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}): Promise<Metadata> {
+  const { slug } = await params;
+
+  const song = songs.find((item) => item.slug === slug);
+
+  if (!song) {
+    notFound();
+  }
+
+  const title = `${song.name} - ${song.language} Christian Song Chords & Keyboard Notes`;
+
+  const description = `${song.description} Download chords and keyboard notes in one convenient PDF for free from Music For God.`;
+
+  return {
+    title,
+    description,
+
+    keywords: [
+      song.name,
+      `${song.name} chords`,
+      `${song.name} keyboard notes`,
+      `${song.language} Christian songs`,
+      "Christian worship song chords",
+      "Christian keyboard notes PDF",
+    ],
+
+    alternates: {
+      canonical: `/songs/${song.slug}`,
+    },
+
+    openGraph: {
+      title,
+      description,
+      type: "article",
+      url: `/songs/${song.slug}`,
+      siteName: "Music For God",
+    },
+
+    twitter: {
+      card: "summary",
+      title,
+      description,
+    },
+  };
 }
 
 export default async function SongPage({
