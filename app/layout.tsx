@@ -26,9 +26,11 @@ export const metadata: Metadata = {
     "Discover Christian worship songs with chords and keyboard notes. Explore Hindi and English worship songs and download convenient PDF resources for free.",
 
   applicationName: "Music For God",
+
   other: {
-  "google-adsense-account": "ca-pub-8132204324770233",
+    "google-adsense-account": "ca-pub-8132204324770233",
   },
+
   keywords: [
     "Christian worship songs",
     "Hindi Christian song chords",
@@ -61,7 +63,39 @@ export const metadata: Metadata = {
   },
 };
 
-export default function RootLayout({ children }: LayoutProps<"/">) {
+// Website structured data
+const structuredData = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://musicforgod.vercel.app/#organization",
+      name: "Music For God",
+      url: "https://musicforgod.vercel.app/",
+      logo: {
+        "@type": "ImageObject",
+        url: "https://musicforgod.vercel.app/logo.png",
+      },
+      sameAs: [
+        "https://youtube.com/@musicforgod8008",
+        "https://www.instagram.com/music_for_god_official/",
+      ],
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://musicforgod.vercel.app/#website",
+      name: "Music For God",
+      url: "https://musicforgod.vercel.app/",
+      publisher: {
+        "@id": "https://musicforgod.vercel.app/#organization",
+      },
+    },
+  ],
+};
+
+export default function RootLayout({
+  children,
+}: LayoutProps<"/">) {
   return (
     <html
       lang="en"
@@ -69,12 +103,19 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     >
       <body>
         <Script
-  id="google-adsense"
-  strategy="beforeInteractive"
-  async
-  src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8132204324770233"
-  crossOrigin="anonymous"
-/>
+          id="google-adsense"
+          strategy="beforeInteractive"
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8132204324770233"
+          crossOrigin="anonymous"
+        />
+
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(structuredData).replace(/</g, "\\u003c"),
+          }}
+        />
 
         {children}
       </body>
