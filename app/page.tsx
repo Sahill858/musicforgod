@@ -156,7 +156,8 @@ export default function Home() {
 
               <Link
                 href={`/songs/${song.slug}`}
-                className="mt-7 block rounded-xl bg-blue-950 px-5 py-3.5 text-center text-sm font-bold text-white transition hover:bg-blue-800"
+                className="mt-7 block rounded-xl bg-blue-950 px-5 py-3.5 text-center text-sm font-bold text-white transition hover:bg-blue-800 song-card animate-fade-in"
+              
               >
                 View Song →
               </Link>
